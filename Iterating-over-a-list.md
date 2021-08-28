@@ -22,6 +22,7 @@ Since pattern matching is non-greedy, `{first} {rest}` will parse the input as o
 Adding items to a list can be done like this:
 
 ```
+
 # add to list
 
 < add {something} to {this list}
@@ -36,4 +37,24 @@ Adding items to a list can be done like this:
 < show {this list}
 * [this list] {content}
 > content: [content]
+
+
+
+# iterate over a list
+
+< iterate over {this list}, do {prefix}
+* [this list] {content} 
+@ _list_all [content] end
+
+# recursion
+< _list_all {first} {rest}
+@ [prefix] [first]
+@ _list_all [rest]
+
+
+
+# say
+< say {something}
+> [something]
+
 ```
