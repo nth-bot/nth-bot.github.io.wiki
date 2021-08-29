@@ -47,6 +47,7 @@ Adding items to a list can be done like this:
 @ _list_all [content] end
 
 # recursion
+
 < _list_all {first} {rest}
 @ [prefix] [first]
 @ _list_all [rest]
@@ -54,6 +55,7 @@ Adding items to a list can be done like this:
 
 
 # say
+
 < say {something}
 > [something]
 
