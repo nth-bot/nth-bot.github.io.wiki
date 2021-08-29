@@ -14,8 +14,8 @@ Here is an example.
 
 # init
 
-< go
-@ add ## new << test >> ok
+< when {msg} say {this}
+@ add ## new << [msg] >> [this]
 > done
 
 ```
