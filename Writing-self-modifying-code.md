@@ -19,3 +19,5 @@ Here is an example.
 > done
 
 ```
+
+Next read: [Indirect variable assignment](https://github.com/nth-bot/nth-bot.github.io/wiki/Indirect-variable-assignment)
