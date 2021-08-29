@@ -1,4 +1,4 @@
-Insertions are resolved before captures, so we can do indirect variable assignment
+Insertions are resolved before captures, so we can do indirect variable assignment:
 
 ```
 
