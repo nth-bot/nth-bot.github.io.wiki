@@ -15,10 +15,7 @@ Here is an example.
 # init
 
 < go
-@ add
-  ## t
-  << test
-  >> ok
+@ add ## new << test >> ok
 > done
 
 ```
