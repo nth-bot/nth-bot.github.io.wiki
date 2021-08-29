@@ -12,3 +12,5 @@ The NthBOT version of an 'hello world' would be:
 
 You'd type this code in the editor (the upper side), and click the 'Refresh' button in the toolbar, in order to insert it in the bot's database.
 The in the terminal (below 'Ready'), you'd type `hi`.
+
+Next read: [Iterating over a list](https://github.com/nth-bot/nth-bot.github.io/wiki/Iterating-over-a-list)
