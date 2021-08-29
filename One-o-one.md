@@ -1,0 +1,14 @@
+NthBOT scripts are based on a simple syntax, and the engine itself is simple.
+
+There is a database that contains rules and data.  the bot receive inputs, emit outputs, and also generate 'selfputs', which are messages that it sends to itself, received by default 1 second after their generation.
+
+The NthBOT version of an 'hello world' would be:
+```
+# simple
+
+< hi
+> hello word
+```
+
+You'd type this code in the editor (the upper side), and click the 'Refresh' button in the toolbar, in order to insert it in the bot's database.
+The in the terminal (below 'Ready'), you'd type `hi`.
