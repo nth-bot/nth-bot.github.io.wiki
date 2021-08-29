@@ -4,4 +4,4 @@
 
 The wiki is still empty but it will grow. In the meantime, the author can be reach on [aidreams.co.uk](https://aidreams.co.uk/forum/) and will happily answer your questions.
 
-Next read: [Iterating over a list](https://github.com/nth-bot/nth-bot.github.io/wiki/Iterating-over-a-list)
+Next read: [101](https://github.com/nth-bot/nth-bot.github.io/wiki/One-o-one)
