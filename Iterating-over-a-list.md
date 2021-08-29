@@ -58,3 +58,5 @@ Adding items to a list can be done like this:
 > [something]
 
 ```
+
+Next read: [Writing self-modifying code](https://github.com/nth-bot/nth-bot.github.io/wiki/Writing-self-modifying-code)
