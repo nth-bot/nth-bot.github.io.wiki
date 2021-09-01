@@ -26,8 +26,8 @@ Adding items to a list can be done like this:
 # add to list
 
 < add {something} to {this list}
-- [this list] {content}
-+ [this list] [content] [something]
+- ## [this list] {content}
++ ## [this list] [content] [something]
 > ok
 
 
@@ -35,7 +35,7 @@ Adding items to a list can be done like this:
 # show list
 
 < show {this list}
-* [this list] {content}
+* ## [this list] {content}
 > content: [content]
 
 
@@ -43,7 +43,7 @@ Adding items to a list can be done like this:
 # iterate over a list
 
 < iterate over {this list}, do {prefix}
-* [this list] {content} 
+* ## [this list] {content} 
 @ _list_all [content] end
 
 # recursion
