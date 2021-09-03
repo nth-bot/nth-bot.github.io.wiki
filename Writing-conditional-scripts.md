@@ -16,7 +16,7 @@ Here is an example of conditional scripts, that can be asked whether mice and bi
 
 
 # if < _ if (true) {then} @ _ [then]
-# if < _ else (false) {then} @ _ [then]
+# if < _ ifnot (false) {then} @ _ [then]
 
 
 # affichage < _ say {content} > [content]
@@ -38,6 +38,6 @@ Here is an example of conditional scripts, that can be asked whether mice and bi
 # input
     < is it true that {question}
     @ _ if ([question]) say yes.
-    @ _ else ([question]) say no.
+    @ _ ifnot ([question]) say no.
 
 ```
