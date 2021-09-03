@@ -1,4 +1,4 @@
-Here is an example of conditional scripts, that can be asked whether mice and birds fly.
+Here is an example of conditional scripts, that can be asked whether mice and birds can fly.
 
 ```
 # and
