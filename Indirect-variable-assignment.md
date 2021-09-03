@@ -15,3 +15,5 @@ Insertions are resolved before captures, so we can do indirect variable assignme
 > [variable] = [ [variable] ]
 
 ```
+
+Next read: [Writing conditional scripts](https://github.com/nth-bot/nth-bot.github.io/wiki/Writing-conditional-scripts)
