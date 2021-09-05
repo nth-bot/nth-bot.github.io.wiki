@@ -1,6 +1,6 @@
 # Welcome to the NthBOT documentation
 
-**nthBot, the 'not too high' bot engine**, is a deliberately simple chatbot engine. It is complete as it is now, with no more than 12 elements of syntax.
+**NthBot, the 'not too high' bot engine**, is a deliberately simple chatbot engine. It is complete as it is now, with no more than 12 elements of syntax.
 
 ```
     Welcome to NthBOT, a minimalist & 'not too high' chatbot engine.
