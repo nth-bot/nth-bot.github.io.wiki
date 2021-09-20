@@ -22,6 +22,7 @@
 
 
 # question
+
 < is an animal mortal?
 > yes
 
