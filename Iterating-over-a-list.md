@@ -1,33 +1,12 @@
 It is possible to iterate over a list, if we parse an input as a list, made of a **first** element and a **rest** element.
 
 ```
-# list handling
-
-< list: {items}
-@ _list_all: [items] end
-
-
-
-# intern
-
-< _list_all: {first} {rest} 
-> item: [first]
-@ _list_all: [rest]
-```
-
-Since pattern matching is non-greedy, `{first} {rest}` will parse the input as only the first word, and then all the rest of the line. The first is shown, while the rest is handled again recursively.
-
-
-
-Adding items to a list can be done like this:
-
-```
 
 # add to list
 
 < add {something} to {this list}
-- ## [this list] {content}
-+ ## [this list] [content] [something]
+- [this list]:{content}
++ [this list]:[content] [something]
 > ok
 
 
@@ -35,7 +14,7 @@ Adding items to a list can be done like this:
 # show list
 
 < show {this list}
-* ## [this list] {content}
+* [this list]:{content}
 > content: [content]
 
 
@@ -43,7 +22,7 @@ Adding items to a list can be done like this:
 # iterate over a list
 
 < iterate over {this list}, do {prefix}
-* ## [this list] {content} 
+* [this list]:{content} 
 @ _list_all [content] end
 
 # recursion
@@ -58,6 +37,16 @@ Adding items to a list can be done like this:
 
 < say {something}
 > [something]
+
+
+
+# automate
+< go
+@ 1 add 1 to num
+@ 2 add 2 to num
+@ 3 add 3 to num
+@ 4 show num
+@ 5 iterate over num, do say
 
 ```
 
