@@ -4,15 +4,15 @@ Insertions are resolved before captures, so we can do indirect variable assignme
 
 # indirect
 
-< let {variable} = {_}
-< let {_} = { [variable] }
+< let {variable} be {_}
+< let {_} be { [variable] }
 > [variable] set
 
 
 # inspect
 
 < inspect {variable}
-> [variable] = [ [variable] ]
+> [variable] is [ [variable] ]
 
 ```
 
